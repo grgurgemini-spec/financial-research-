@@ -568,5 +568,17 @@
   "frac_above": 0.5432,
   "flags": [],
   "map": "maps/2026-12-02.png"
+ },
+ {
+  "date": "2026-12-05",
+  "item_id": "S2B_33TVK_20261205_0_L2A",
+  "cloud_cover_scene": 5.66,
+  "valid_frac": 0.9737,
+  "mean_index": -0.0282,
+  "frac_above": 0.2087,
+  "flags": [
+   "snowmelt_onset"
+  ],
+  "map": "maps/2026-12-05.png"
  }
 ]
