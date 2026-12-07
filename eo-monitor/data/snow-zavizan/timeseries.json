@@ -580,5 +580,15 @@
    "snowmelt_onset"
   ],
   "map": "maps/2026-12-05.png"
+ },
+ {
+  "date": "2026-12-07",
+  "item_id": "S2C_33TVK_20261207_0_L2A",
+  "cloud_cover_scene": 28.72,
+  "valid_frac": 0.5416,
+  "mean_index": -0.1779,
+  "frac_above": 0.064,
+  "flags": [],
+  "map": "maps/2026-12-07.png"
  }
 ]
