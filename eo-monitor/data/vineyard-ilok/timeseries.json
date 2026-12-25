@@ -358,5 +358,15 @@
   "frac_above": 0.5288,
   "flags": [],
   "map": "maps/2026-12-16.png"
+ },
+ {
+  "date": "2026-12-24",
+  "item_id": "S2C_34TCR_20261224_0_L2A",
+  "cloud_cover_scene": 12.06,
+  "valid_frac": 1.0,
+  "mean_index": 0.2268,
+  "frac_above": 0.5519,
+  "flags": [],
+  "map": "maps/2026-12-24.png"
  }
 ]
