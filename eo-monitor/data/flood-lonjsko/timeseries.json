@@ -358,5 +358,15 @@
   "frac_above": 0.0208,
   "flags": [],
   "map": "maps/2026-12-27.png"
+ },
+ {
+  "date": "2027-01-01",
+  "item_id": "S2B_33TXL_20270101_0_L2A",
+  "cloud_cover_scene": 37.07,
+  "valid_frac": 0.6579,
+  "mean_index": -0.4162,
+  "frac_above": 0.0219,
+  "flags": [],
+  "map": "maps/2027-01-01.png"
  }
 ]
